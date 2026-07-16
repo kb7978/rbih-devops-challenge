@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: payment-config
+  namespace: rbih-devops
+
+data:
+  PROCESSOR_URL: "http://payment-processor:8080/process"
